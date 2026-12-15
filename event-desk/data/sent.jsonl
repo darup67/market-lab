@@ -1124,3 +1124,13 @@
 {"t": 1796922820.051712, "email": "technology", "subject": "Event Desk \u00b7 Market Digest: ACT 1 \u00b7 risk $1,100 \u00b7 max profit $900 \u00b7 SKYD \u00b7 11 sections", "ok": false, "test": false}
 {"t": 1796922820.0519822, "email": "utilities", "subject": "Event Desk \u00b7 Market Digest: ACT 1 \u00b7 risk $1,100 \u00b7 max profit $900 \u00b7 SKYD \u00b7 11 sections", "ok": false, "test": false}
 {"t": 1797351106.5050418, "email": "watchlist", "subject": "Event Desk \u00b7 Watchlist briefing: 1 earnings ahead, 0 material headlines (in morning brief)", "ok": true, "test": false}
+{"t": 1797351487.841938, "email": "communication", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.8431559, "email": "consumer-discretionary", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.843414, "email": "consumer-staples", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.8435981, "email": "energy", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.843759, "email": "financials", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.843913, "email": "industrials", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.84407, "email": "materials", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.8442209, "email": "real-estate", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.844521, "email": "technology", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
+{"t": 1797351487.8447309, "email": "utilities", "subject": "Event Desk \u00b7 Market Digest: no spread passes \u00b7 10 sections", "ok": false, "test": false}
